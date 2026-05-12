@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import buildingImg from "@/public/images/buildings2.png";
 
 export default function Hero() {
   return (
@@ -50,7 +51,7 @@ export default function Hero() {
             <div className="relative rounded-xl overflow-hidden aspect-4/3">
               <div className="absolute inset-0 bg-slate-100 animate-pulse" />
               <Image
-                src="/hero.png"
+                src={buildingImg}
                 alt="Madrasa Students"
                 fill
                 sizes="(max-width: 768px) 50vw, 50vw"

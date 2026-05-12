@@ -1,4 +1,5 @@
-import { BookOpen, MapPin, Phone, Mail, Heart, ExternalLink } from "lucide-react";
+import { MapPin, Phone, Mail, Heart, ExternalLink } from "lucide-react";
+import Image from "next/image";
 
 const quickLinks = [
   { href: "#about", label: "আমাদের সম্পর্কে" },
@@ -23,7 +24,13 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <div className="flex items-center gap-2.5 mb-5">
               <div className="w-10 h-10 bg-emerald-600 rounded-xl flex items-center justify-center">
-                <BookOpen className="text-white" size={20} />
+                <Image
+                  src="/logo.png"
+                  alt="Logo"
+                  width={50}
+                  height={50}
+                  className="opacity-80"
+                />
               </div>
               <span className="text-lg font-bold font-bengali text-white">
                 মাদরাসাতুদ দাওয়াহ

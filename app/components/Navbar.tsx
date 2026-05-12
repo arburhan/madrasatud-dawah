@@ -20,10 +20,10 @@ export default function Navbar() {
         {/* Logo */}
         <a href="#" className="flex items-center gap-2.5 no-underline">
           <Image
-            src="/globe.svg"
+            src="/logo.png"
             alt="Logo"
-            width={32}
-            height={32}
+            width={50}
+            height={50}
             className="opacity-80"
           />
           <span className="text-lg font-bold font-bengali text-emerald-800">

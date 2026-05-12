@@ -7,6 +7,7 @@ import {
   Building,
   BookHeart,
 } from "lucide-react";
+import Link from "next/link";
 
 const features = [
   {
@@ -118,12 +119,13 @@ export default function Features() {
                   <p className="text-xs text-slate-400 mb-4">
                     (পার্সোনাল - সেন্ড মানি)
                   </p>
-                  <a
-                    href="#donation"
+                  <Link
+                    href="https://tiny.cc/madrasah"
+                    target="_blank"
                     className="btn-primary btn-sm text-sm"
                   >
                     বিস্তারিত দেখুন →
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

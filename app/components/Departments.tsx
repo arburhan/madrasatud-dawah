@@ -10,7 +10,7 @@ const departments = [
 export default function Departments() {
   return (
     <section id="admission" className="py-8 md:py-12 bg-slate-50/70">
-      <div className="container-main grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+      <div className="container-main grid lg:grid-cols-2 lg:items-center gap-12 lg:gap-16 items-start">
         {/* Left — Departments */}
         <div>
           <div className="section-badge">✦ আমাদের বিভাগসমূহ</div>
